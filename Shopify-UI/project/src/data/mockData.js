@@ -1,0 +1,120 @@
+// Mock Users Data
+export const mockUsers = [
+  {
+    id: 'admin1',
+    name: 'Admin User',
+    email: 'admin@agriverse.com',
+    password: 'admin123',
+    role: 'admin',
+  },
+  {
+    id: 'buyer1',
+    name: 'John Consumer',
+    email: 'john@example.com',
+    password: 'password123',
+    role: 'buyer',
+  },
+  {
+    id: 'buyer2',
+    name: 'Sarah Johnson',
+    email: 'sarah@example.com',
+    password: 'password123',
+    role: 'buyer',
+  },
+  {
+    id: 'farmer1',
+    name: 'James Smith',
+    email: 'james@farm.com',
+    password: 'password123',
+    role: 'farmer',
+  },
+  {
+    id: 'coordinator1',
+    name: 'Maria Garcia',
+    email: 'maria@farm.com',
+    password: 'password123',
+    role: 'coordinator',
+  },
+]
+
+// Mock Products Data with prices in INR
+export const mockProducts = [
+  {
+    id: 'prod1',
+    name: 'Organic Apples',
+    description: 'Freshly harvested organic apples grown without pesticides',
+    price: 299,
+    image: 'https://images.pexels.com/photos/1510392/pexels-photo-1510392.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'farmer1',
+    category: 'Fruits',
+    approved: true,
+    inStock: true,
+  },
+  {
+    id: 'prod2',
+    name: 'Fresh Carrots',
+    description: 'Locally grown organic carrots, perfect for salads and cooking',
+    price: 199,
+    image: 'https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'farmer1',
+    category: 'Vegetables',
+    approved: true,
+    inStock: true,
+  },
+  {
+    id: 'prod3',
+    name: 'Raw Honey',
+    description: 'Pure, unfiltered honey from local beekeepers',
+    price: 749,
+    image: 'https://images.pexels.com/photos/1638523/pexels-photo-1638523.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'coordinator1',
+    category: 'Pantry',
+    approved: true,
+    inStock: true,
+  },
+  {
+    id: 'prod4',
+    name: 'Organic Potatoes',
+    description: 'Versatile potatoes for all your cooking needs',
+    price: 399,
+    image: 'https://images.pexels.com/photos/144248/potatoes-vegetables-erdfrucht-bio-144248.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'coordinator1',
+    category: 'Vegetables',
+    approved: true,
+    inStock: true,
+  },
+  {
+    id: 'prod5',
+    name: 'Free-range Eggs',
+    description: 'Eggs from free-range, pasture-raised chickens',
+    price: 499,
+    image: 'https://images.pexels.com/photos/162712/egg-white-food-protein-162712.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'farmer1',
+    category: 'Dairy & Eggs',
+    approved: true,
+    inStock: true,
+  },
+  {
+    id: 'prod6',
+    name: 'Fresh Spinach',
+    description: 'Organic spinach leaves, freshly harvested',
+    price: 299,
+    image: 'https://images.pexels.com/photos/2325843/pexels-photo-2325843.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+    farmer: 'coordinator1',
+    category: 'Vegetables',
+    approved: false,
+    inStock: true,
+  },
+]
+
+// Categories
+export const categories = [
+  'Fruits',
+  'Vegetables',
+  'Dairy & Eggs',
+  'Meat',
+  'Pantry',
+  'Bakery',
+  'Beverages',
+  'Other'
+]
